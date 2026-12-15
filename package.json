@@ -13,7 +13,9 @@
     "preview": "node profile/preview.mjs",
     "test": "node --test",
     "build": "npm run render && npm run validate",
-    "update": "npm run fetch && npm run build"
+    "update": "npm run fetch && npm run build",
+    "verify:live": "node profile/verify-live.mjs",
+    "assert:fresh": "node profile/assert-fresh.mjs"
   },
   "dependencies": {
     "sharp": "0.35.6",

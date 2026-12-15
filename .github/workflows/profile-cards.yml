@@ -1,7 +1,7 @@
 name: Profile Cards
 on:
   schedule:
-    - cron: "23 0 * * *"
+    - cron: "17 */3 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -35,6 +35,12 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: npm run build
+      - name: Verify live data and generated cards
+        id: verification
+        continue-on-error: true
+        run: npm run verify:live
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Publish generated profile
         run: |
           if [ -n "$(git status --porcelain -- README.md profile/data profile/cards)" ]; then
@@ -43,4 +49,9 @@ jobs:
             git add README.md profile/data profile/cards
             git commit -m "chore(profile): refresh GitHub and LeetCode activity [skip ci]"
             git push origin HEAD:main
-          fi
+      - name: Report degraded sources
+        if: always()
+        run: npm run assert:fresh
+      - name: Report verification failure
+        if: always() && steps.verification.outcome == 'failure'
+        run: exit 1

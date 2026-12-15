@@ -6,35 +6,38 @@
       "id": "R_kgDOU1U_7Q",
       "name": "AURA",
       "nameWithOwner": "eswarb-dev/AURA",
-      "description": "A.U.R.A. — Artificial Unified Response Assistant : Built a local AI voice assistant with real-time speech, reasoning, memory, vision, system controls and a React HUD.",
       "url": "https://github.com/eswarb-dev/AURA",
-      "isArchived": false,
+      "description": "A.U.R.A. — Artificial Unified Response Assistant : Built a local AI voice assistant with real-time speech, reasoning, memory, vision, system controls and a React HUD.",
       "primaryLanguage": {
         "name": "JavaScript",
         "color": "#f1e05a"
       },
-      "topics": []
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "archived": false
     },
     {
       "id": "R_kgDOTRIMEw",
       "name": "VenueVerse",
       "nameWithOwner": "eswarb-dev/VenueVerse",
-      "description": "A campus venue booking and approval system for discovering halls, submitting requests, tracking approvals, receiving notifications, and managing booking receipts.",
       "url": "https://github.com/eswarb-dev/VenueVerse",
-      "isArchived": false,
+      "description": "A campus venue booking and approval system for discovering halls, submitting requests, tracking approvals, receiving notifications, and managing booking receipts.",
       "primaryLanguage": {
         "name": "TypeScript",
         "color": "#3178c6"
       },
-      "topics": []
+      "topics": [],
+      "stars": 1,
+      "forks": 0,
+      "archived": false
     },
     {
       "id": "R_kgDOWRX1wQ",
       "name": "Agent-Escape-Room",
       "nameWithOwner": "eswarb-dev/Agent-Escape-Room",
-      "description": "A sandboxed AI security research framework for evaluating prompt injection, agent authorization, tool misuse, and progressive security defenses using local LLMs, Docker isolation, and synthetic environments.",
       "url": "https://github.com/eswarb-dev/Agent-Escape-Room",
-      "isArchived": false,
+      "description": "A sandboxed AI security research framework for evaluating prompt injection, agent authorization, tool misuse, and progressive security defenses using local LLMs, Docker isolation, and synthetic environments.",
       "primaryLanguage": {
         "name": "Python",
         "color": "#3572A5"
@@ -43,20 +46,26 @@
         "access-control",
         "agentic-ai",
         "ai-agents"
-      ]
+      ],
+      "stars": 1,
+      "forks": 0,
+      "archived": false
     },
     {
       "id": "R_kgDOQ-4FVQ",
       "name": "AgroSphere360",
       "nameWithOwner": "eswarb-dev/AgroSphere360",
-      "description": null,
       "url": "https://github.com/eswarb-dev/AgroSphere360",
-      "isArchived": false,
+      "description": null,
       "primaryLanguage": {
         "name": "Python",
         "color": "#3572A5"
       },
-      "topics": []
+      "topics": [],
+      "stars": 1,
+      "forks": 1,
+      "archived": false
     }
-  ]
+  ],
+  "totalCount": 4
 }
