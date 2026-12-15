@@ -44,6 +44,19 @@
         "agentic-ai",
         "ai-agents"
       ]
+    },
+    {
+      "id": "R_kgDOQ-4FVQ",
+      "name": "AgroSphere360",
+      "nameWithOwner": "eswarb-dev/AgroSphere360",
+      "description": null,
+      "url": "https://github.com/eswarb-dev/AgroSphere360",
+      "isArchived": false,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "topics": []
     }
   ]
 }
