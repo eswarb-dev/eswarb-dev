@@ -1,10 +1,12 @@
+> Historical implementation report. The portrait implementation below has been superseded by PROFILE_CARD_UPDATE_REPORT.md; these commands are no longer active.
+
 # Profile update report
 
 ## Architecture and scope
 
 The existing project uses Python scripts, Pillow/OpenCV/NumPy for portrait preparation, and native SVG generation. `prep_photo.py` previously removed backgrounds with rembg and applied CLAHE; `make_ascii_svg.py` read the tracked `source-prepped.png`. The repository also contains an older `me.png`; the exact provenance of the old preprocessed image is not recorded. `make_info_card.py` generates the hand-authored neofetch panel. The old scheduled job scraped GitHub contribution HTML with requests/BeautifulSoup and rendered a heatmap.
 
-The implementation retains the portrait generator, terminal dimensions (840 × 875), palette, controls, footer, and SMIL typing animation. `info-card.svg`, its generator, biography, links, stack, highlights, and featured work are unchanged. Two compact statistics panels replace the README's old heatmap reference to avoid duplicate activity statistics. Legacy heatmap scripts/assets remain available but are no longer scheduled or embedded.
+The implementation retains the portrait generator, terminal dimensions (840 Ã— 875), palette, controls, footer, and SMIL typing animation. `info-card.svg`, its generator, biography, links, stack, highlights, and featured work are unchanged. Two compact statistics panels replace the README's old heatmap reference to avoid duplicate activity statistics. Legacy heatmap scripts/assets remain available but are no longer scheduled or embedded.
 
 Modified: `README.md`, `avi-ascii.svg`, `scripts/prep_photo.py`, `scripts/make_ascii_svg.py`, dependency lists, and `.github/workflows/update-profile-art.yml`.
 
@@ -12,7 +14,7 @@ Added: `.gitignore`, `scripts/profile_data.py`, `scripts/update_profile.py`, `sc
 
 ## Portrait
 
-Source: local `me.jpeg` (1346 × 1920), visually confirmed as the supplied white-background photograph with glasses and a light shirt. EXIF orientation is corrected. Optional white-background processing preserves glasses and avoids downloading a segmentation model. CLAHE retains facial detail; white pixels become blank glyphs. The headshot crop retains the full top edge and shoulders while omitting the lower torso. Aspect-preserving padding in physical character space corrects the previous direct-resize distortion.
+Source: local `me.jpeg` (1346 Ã— 1920), visually confirmed as the supplied white-background photograph with glasses and a light shirt. EXIF orientation is corrected. Optional white-background processing preserves glasses and avoids downloading a segmentation model. CLAHE retains facial detail; white pixels become blank glyphs. The headshot crop retains the full top edge and shoulders while omitting the lower torso. Aspect-preserving padding in physical character space corrects the previous direct-resize distortion.
 
 Reproduce locally:
 

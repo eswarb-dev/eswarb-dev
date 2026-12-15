@@ -3,11 +3,12 @@ Build a neofetch-style info card SVG (Andrew6rant style) to sit to the RIGHT of
 the ASCII portrait: colored key/value rows for work experience, tech stack, and
 highlights -- NOT GitHub stats (the contribution graph covers those).
 
-Static content, hand-authored below. Lines fade/slide in on a short stagger so
+Static content, hand-authored in data/profile.json. Lines fade/slide in on a short stagger so
 it feels like the panel is printing alongside the portrait. STATIC=1 emits the
 frozen state for Quick Look previews.
 """
 import html
+import json
 import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -32,39 +33,22 @@ GREEN = "#3fb950"
 ACCENT = "#22d3ee"
 
 # ===========================================================================
-#  EDIT THIS  -- your info panel. It re-lays-out automatically; if it gets too
+#  EDIT data/profile.json -- shared identity and info panel rows. If it gets too
 #  tall for the card, bump H above (and the width= in your profile README).
 #  The username in the header is HOST below.
 #
 #  row types:
 #    ("host",)              -> "you@github" header + rule
 #    ("kv", key, value)     -> orange key + light value
-#    ("sec", title)         -> blue "— title —" section rule
+#    ("sec", title)         -> blue "â€” title â€”" section rule
 #    ("bul", text)          -> green dot + light bullet
 #    ("gap",)               -> a little vertical space
 # ===========================================================================
-HOST = "eswarb-dev"   # shown as  you@github  in the header
+with open(os.path.join(HERE, "..", "data", "profile.json"), encoding="utf-8") as source:
+    PROFILE = json.load(source)
+HOST = PROFILE["github"]
 
-ROWS = [
-    ("host",),
-    ("kv", "Name", "Eswar B"),
-    ("kv", "Role", "AI Engineer | Full Stack Dev"),
-    ("kv", "Mobile", "React Native, Expo, Flutter"),
-    ("kv", "Builds", "AI products, apps, automation"),
-    ("kv", "Focus", "Real workflows, clean interfaces"),
-    ("gap",),
-    ("sec", "Stack"),
-    ("kv", "Code", "Python, JavaScript, Dart"),
-    ("kv", "Frontend", "React, React Native, Expo"),
-    ("kv", "Backend", "Node.js, Supabase, Postgres, SQLite"),
-    ("kv", "AI / CV", "ML fundamentals, YOLO, TFLite, Gemini"),
-    ("gap",),
-    ("sec", "Highlights"),
-    ("bul", "VenueVerse: campus booking workflows"),
-    ("bul", "HireWave: AI-assisted recruitment tools"),
-    ("bul", "Hacksprint 2.0 finalist"),
-    ("bul", "Graphic design intern; UI/UX exposure"),
-]
+ROWS = PROFILE["rows"]
 
 
 def esc(s):

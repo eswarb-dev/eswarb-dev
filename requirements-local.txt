@@ -1,9 +1,4 @@
-# Local-only deps for generating the portrait + info card + first heatmap.
-# The scheduled GitHub Action only needs scripts/requirements.txt (requests).
+# Local photographic image optimization; no segmentation or generative processing.
 pillow
-numpy
-opencv-python
-rembg
-onnxruntime
-# Only needed to run the retired contribution HTML scraper manually.
+# Only for the legacy contribution scraper, not scheduled automation.
 beautifulsoup4==4.12.3
