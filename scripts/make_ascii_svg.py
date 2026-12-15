@@ -20,7 +20,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 # defaults to the prepped grayscale image (see prep_photo.py), which already has
 # the background removed + local contrast applied.
-SRC = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "..", "source-prepped.png")
+SRC = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "..", "source-prepped-local.png")
 OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(HERE, "..", "avi-ascii.svg")
 
 COLS = 100
@@ -57,12 +57,16 @@ ROW_DUR = 0.11
 STAGGER = 0.11       # == ROW_DUR -> a single cursor sweeping down
 
 # ---- 1. sample the image into a COLS x ROWS grayscale grid ----------------
-im = Image.open(SRC).convert("L")               # grayscale
+im = ImageOps.exif_transpose(Image.open(SRC)).convert("L")
 if SHARPEN:
     im = im.filter(ImageFilter.UnsharpMask(radius=2, percent=140, threshold=2))
 im = ImageEnhance.Brightness(im).enhance(BRIGHTNESS)
 im = ImageEnhance.Contrast(im).enhance(CONTRAST)
-im = im.resize((COLS, ROWS), Image.LANCZOS)
+# Fit in physical character space first, then sample the non-square cells.
+# Directly resizing a portrait to a nearly square terminal stretches the face.
+im = ImageOps.pad(im, (ART_W, ART_H), method=Image.Resampling.LANCZOS,
+                  color=255, centering=(0.5, 0.5))
+im = im.resize((COLS, ROWS), Image.Resampling.LANCZOS)
 px = im.load()
 
 STATIC = bool(os.environ.get("STATIC"))  # emit frozen state for previews

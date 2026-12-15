@@ -23,8 +23,10 @@ Building practical AI products, mobile applications, and automation tools that s
 
 <br>
 
-<!-- animated contribution graph, refreshed daily by the workflow -->
-<img src="./contrib-heatmap.svg" width="860" alt="GitHub contribution graph" />
+<!-- PROFILE-STATS:START -->
+<a href="https://github.com/eswarb-dev"><img src="./github-stats.svg" width="420" alt="GitHub public repositories, stars, contributions and recent project pushes" /></a>
+<a href="https://leetcode.com/u/EswarBalu/"><img src="./leetcode-stats.svg" width="420" alt="EswarBalu LeetCode solved problems, difficulty counts, ranking and submission acceptance" /></a>
+<!-- PROFILE-STATS:END -->
 
 </div>
 

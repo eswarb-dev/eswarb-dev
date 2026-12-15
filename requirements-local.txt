@@ -1,7 +1,9 @@
 # Local-only deps for generating the portrait + info card + first heatmap.
-# The daily GitHub Action only needs scripts/requirements.txt (requests + bs4).
+# The scheduled GitHub Action only needs scripts/requirements.txt (requests).
 pillow
 numpy
 opencv-python
 rembg
 onnxruntime
+# Only needed to run the retired contribution HTML scraper manually.
+beautifulsoup4==4.12.3

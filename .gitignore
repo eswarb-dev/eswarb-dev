@@ -1,0 +1,7 @@
+me.jpeg
+me.jpg
+me.webp
+.preview/
+__pycache__/
+*.tmp
+source-prepped-local.png
