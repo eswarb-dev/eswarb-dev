@@ -1,4 +1,0 @@
-# Local photographic image optimization; no segmentation or generative processing.
-pillow
-# Only for the legacy contribution scraper, not scheduled automation.
-beautifulsoup4==4.12.3

@@ -1,0 +1,23 @@
+{
+  "name": "eswar-purple-profile",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "validate": "node profile/validate.mjs",
+    "preview": "node profile/preview.mjs",
+    "test": "node --test",
+    "build": "npm run render && npm run validate",
+    "update": "npm run fetch && npm run build"
+  },
+  "dependencies": {
+    "sharp": "0.35.6",
+    "simple-icons": "15.21.0",
+    "subset-font": "1.7.0"
+  }
+}

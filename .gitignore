@@ -1,14 +1,3 @@
-me.jpeg
-me.jpg
-me.webp
-.preview/
-__pycache__/
-*.tmp
-source-prepped-local.png
 node_modules/
-interactive-profile/dist/
-interactive-profile/public/
-interactive-profile/test-results/
-interactive-profile/playwright-report/
-me.png
-source-prepped.png
+preview/*.png
+preview/portrait.html

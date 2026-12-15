@@ -1,52 +1,14 @@
-<!--
-  This is your PROFILE README. It goes in a repo named exactly after your
-  username (e.g. github.com/OCTOCAT/OCTOCAT) so GitHub shows it on your profile.
-  Widths 320/490 align the photographic card and terminal panel. If you
-  change the generated card height, re-match these display widths.
--->
 <div align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/dark/header.svg"><img src="./profile/cards/light/header.svg" alt="Eswar B, AI Engineer | Full Stack Developer" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/dark/about.svg"><img src="./profile/cards/light/about.svg" alt="About Eswar" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/dark/stack.svg"><img src="./profile/cards/light/stack.svg" alt="Technology stack" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/dark/stats.svg"><img src="./profile/cards/light/stats.svg" alt="GitHub statistics" width="49%"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/dark/languages.svg"><img src="./profile/cards/light/languages.svg" alt="Repository languages" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/dark/streak.svg"><img src="./profile/cards/light/streak.svg" alt="Contribution activity" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/dark/leetcode.svg"><img src="./profile/cards/light/leetcode.svg" alt="LeetCode statistics" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/dark/projects-heading.svg"><img src="./profile/cards/light/projects-heading.svg" alt="Featured projects" width="100%"></picture>
+<a href="https://github.com/eswarb-dev/Agent-Escape-Room"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/dark/project-1.svg"><img src="./profile/cards/light/project-1.svg" alt="Agent Escape Room" width="49%"></picture></a> <a href="https://github.com/eswarb-dev/VenueVerse"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/dark/project-2.svg"><img src="./profile/cards/light/project-2.svg" alt="VenueVerse" width="49%"></picture></a>
+<a href="https://github.com/eswarb-dev/Hire-Wave"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/dark/project-3.svg"><img src="./profile/cards/light/project-3.svg" alt="HireWave" width="49%"></picture></a> <a href="https://github.com/eswarb-dev/Cattle-Breed-Classification"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/dark/project-4.svg"><img src="./profile/cards/light/project-4.svg" alt="BovineScan" width="49%"></picture></a>
 
-<table>
-<tr>
-<td valign="top"><a href="https://eswarb-dev.github.io/eswarb-dev/"><img src="./assets/profile/profile-card.webp" width="320" alt="Eswar B — open interactive developer profile card" /></a></td>
-<td valign="top"><img src="./info-card.svg" width="490" alt="Experience, stack, highlights" /></td>
-</tr>
-</table>
-
-## Eswar B
-
-**AI Engineer | Full Stack Developer | Mobile App Developer | Product Builder**
-
-Building practical AI products, mobile applications, and automation tools that solve real-world problems.
-
-[Portfolio](https://eswar.me) / [LinkedIn](https://www.linkedin.com/in/eswar-balu28) / [Email](mailto:eswarbalu28@gmail.com)
-
-<br>
-
-<!-- PROFILE-STATS:START -->
-<a href="https://github.com/eswarb-dev"><img src="./github-stats.svg" width="420" alt="GitHub public repositories, stars, contributions and recent project pushes" /></a>
-<a href="https://leetcode.com/u/EswarBalu/"><img src="./leetcode-stats.svg" width="420" alt="EswarBalu LeetCode solved problems, difficulty counts, ranking and submission acceptance" /></a>
-<!-- PROFILE-STATS:END -->
-
+<a href="https://eswar.me"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/dark/link-portfolio.svg"><img src="./profile/cards/light/link-portfolio.svg" alt="Eswar B — Portfolio" width="23%"></picture></a> <a href="https://www.linkedin.com/in/eswar-balu28"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/dark/link-linkedin.svg"><img src="./profile/cards/light/link-linkedin.svg" alt="Eswar B — LinkedIn" width="23%"></picture></a> <a href="mailto:eswarbalu28@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/dark/link-email.svg"><img src="./profile/cards/light/link-email.svg" alt="Eswar B — Email" width="23%"></picture></a> <a href="https://leetcode.com/u/EswarBalu/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/dark/link-leetcode.svg"><img src="./profile/cards/light/link-leetcode.svg" alt="Eswar B — LeetCode" width="23%"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/dark/footer.svg"><img src="./profile/cards/light/footer.svg" alt="Decorative completion animation" width="100%"></picture>
 </div>
-
-## Featured Work
-
-**VenueVerse**  
-Campus venue and hall booking platform built with React Native, Expo, Supabase, and PostgreSQL. Covers authentication, role-based access, venue and booking management, approval workflows, QR receipt verification, PDF booking receipts, and notifications.
-
-**HireWave**  
-AI-assisted campus recruitment platform with React, Node.js, SQLite, Google Gemini, role-based dashboards, job posting, application tracking, resume analysis, and authentication.
-
-**BovineScan**  
-AI-powered cattle breed classification and identification platform using computer vision, YOLO, TensorFlow Lite, mobile inference, biometric muzzle recognition, and analytics.
-
-**StudyMate**  
-AI learning platform focused on generated study materials, MCQs, backend logic, learning analytics, and a student-focused interface.
-
-**Portfolio Website**  
-Personal developer portfolio: [eswar.me](https://eswar.me)
-
-## Focus
-
-Python / JavaScript / Dart / React / React Native / Expo / Flutter / Node.js / Supabase / PostgreSQL / SQLite / Computer Vision / YOLO / TensorFlow Lite / Gemini AI Integration / UI/UX Design
