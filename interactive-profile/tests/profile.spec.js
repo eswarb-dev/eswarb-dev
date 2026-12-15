@@ -49,3 +49,19 @@ test('reduced motion has no 3D rotation and mobile fits', async ({ page }) => {
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   expect(await page.locator('.profile-back').evaluate(el => el.scrollHeight <= el.clientHeight)).toBe(true);
 });
+
+test('changing reduced motion on an open page stops 3D motion', async ({ page }) => {
+  await page.goto('./');
+  const card = page.getByRole('button');
+  await card.click();
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await expect(card).toHaveAttribute('data-fade', 'back');
+  await expect(page.locator('.flip-card__rotor')).toHaveCSS('transform', 'none');
+  await card.focus();
+  await page.keyboard.press('Enter');
+  await expect(card).toHaveAttribute('data-fade', 'front');
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await expect(card).not.toHaveAttribute('data-fade');
+  await card.click();
+  await expect(card).toHaveAttribute('aria-pressed', 'true');
+});

@@ -6,7 +6,6 @@ import {
   motion,
   useMotionTemplate,
   useMotionValue,
-  useReducedMotion,
   useSpring,
   useTransform
 } from 'motion/react';
@@ -53,7 +52,18 @@ export default function FlipCard({
   ariaLabel = 'Flip card',
   className = ''
 }) {
-  const reduce = useReducedMotion();
+  // Motion 12 snapshots this preference at mount. Subscribe explicitly so an
+  // OS/browser accessibility change also stops motion on an already-open card.
+  const [reduce, setReduce] = useState(() =>
+    typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  );
+  useEffect(() => {
+    const media = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const update = () => setReduce(media.matches);
+    update();
+    media.addEventListener('change', update);
+    return () => media.removeEventListener('change', update);
+  }, []);
   const controlled = flipped !== undefined;
   const [inner, setInner] = useState(defaultFlipped);
   const [dragging, setDragging] = useState(false);
@@ -72,6 +82,18 @@ export default function FlipCard({
   const sheen = useSpring(0, LIFT_SPRING);
   const gx = useMotionValue(50);
   const gy = useMotionValue(50);
+
+  useEffect(() => {
+    if (!reduce) return;
+    spin.current?.stop();
+    grip.current = null;
+    setDragging(false);
+    turn.jump(target.current);
+    tiltX.jump(0);
+    tiltY.jump(0);
+    lift.jump(1);
+    sheen.jump(0);
+  }, [reduce, turn, tiltX, tiltY, lift, sheen]);
 
   const sumX = useTransform([turn, tiltX], ([t, x]) => t + x);
   const sumY = useTransform([turn, tiltY], ([t, y]) => t + y);
@@ -252,7 +274,7 @@ export default function FlipCard({
           style={axis === 'x' ? { scaleY: spread, opacity: shade } : { scaleX: spread, opacity: shade }}
         />
       ) : null}
-      <motion.div className="flip-card__rotor" style={reduce ? undefined : rotorStyle}>
+      <motion.div className="flip-card__rotor" style={reduce ? { transform: 'none' } : rotorStyle}>
         <div className="flip-card__face flip-card__face--front" aria-hidden={shown} inert={shown}>
           {front}
           {glare ? <span className="flip-card__glare" aria-hidden="true" /> : null}

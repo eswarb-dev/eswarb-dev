@@ -27,7 +27,7 @@ ProfileCard uses graphite framing, restrained cyan/blue/violet foil, the unalter
 
 FlipCard alone owns perspective, rotation, pointer capture, drag, hover scaling, spring transitions, and glare. A small explicit `passive` extension to ProfileCard skips its entire RAF/pointer/ResizeObserver engine and orientation listener. Its tilt, intro, parallax, and glare are disabled; application CSS removes its independent perspective/transform. The remaining foil is a static presentation layer, behind the photograph. FlipCard glare is masked to the frame edges to keep facial colors clear.
 
-The root is keyboard focusable with a visible focus ring and a descriptive label; hidden faces are `aria-hidden` and inert. There are no nested buttons or links inside it. Reduced motion uses an immediate face switch without 3D movement. Touch uses vertical-pan behavior; device-orientation tilt is disabled. Upstream cleanup stops active springs and the passive inner card starts no animation loops.
+The root is keyboard focusable with a visible focus ring and a descriptive label; hidden faces are `aria-hidden` and inert. There are no nested buttons or links inside it. Reduced motion uses an immediate face switch without 3D movement. Live validation exposed that Motion 12's preference hook only snapshots at mount; FlipCard now subscribes to preference changes, cleans up that listener, stops active springs, and explicitly clears the rotor transform. A regression test covers toggling the preference while the page is open. Touch uses vertical-pan behavior; a simulated mobile swipe scrolled 340 px without flipping. Device-orientation tilt is disabled. The passive inner card starts no animation loops.
 
 ## Shared metadata and preserved content
 
@@ -43,7 +43,7 @@ Interactive: an isolated Vite/React application in `interactive-profile/`. Asset
 
 The existing `23 */6 * * *` statistics workflow is unchanged. A separate Pages deployment workflow runs on relevant source changes, manual dispatch, and completion of successful existing statistics workflow runs. This keeps published statistics current without adding another scheduler or API fetcher. It checks out trusted `main`, installs locked dependencies, builds, runs browser tests, and deploys via GitHub's official Pages actions pinned to verified commit SHAs. Only the deployment job gets Pages-write and OIDC permissions.
 
-The repository initially had no Pages configuration (API returned 404). A new workflow-based Pages configuration was created successfully with no custom domain or conflicting deployment. Configured URL: `https://eswarb-dev.github.io/eswarb-dev/`. Deployed URL verification and README linking are pending the first successful deployment; no unverified Pages link has been added to the README.
+The repository initially had no Pages configuration (API returned 404). A new workflow-based Pages configuration was created successfully with no custom domain or conflicting deployment. Verified deployed URL: https://eswarb-dev.github.io/eswarb-dev/ (HTTP 200, all images loaded). The README portrait now links to that verified site.
 
 ## Dependencies and validation
 
@@ -52,7 +52,7 @@ Added React/React DOM, Motion (the registry-compatible 12.x range), `@hugeicons/
 Executed locally:
 
 - Production build succeeded; production dependency audit reported zero known vulnerabilities.
-- Three Playwright browser tests passed in installed Edge: photo/assets, keyboard/inert faces, click/drag flipping, reduced-motion behavior, mobile width and back-face overflow.
+- Four Playwright browser tests passed in installed Edge: photo/assets, keyboard/inert faces, click/drag flipping, reduced-motion behavior (including changes after page load), mobile width and back-face overflow.
 - All eight existing Python statistics tests passed.
 - YAML workflows parsed; `git diff --check` passed.
 - Desktop (1000 px) and mobile (390 px) front/back screenshots were rendered and inspected. Facial features and natural colors remain intact; back text is upright, no face shows through the other, panel edges align, and mobile content stacks. Screenshot files are ignored under `.preview/`.
@@ -65,7 +65,11 @@ Visual refinement follows the supplied direction with targeted guidance from [Un
 
 Repository-local identity: `eswarb-dev <eswarbalu28@gmail.com>`. Remote: `https://github.com/eswarb-dev/eswarb-dev.git`. Branch: verified default `main`. Global settings and other authenticated accounts are unchanged.
 
-Implementation commit hash, push status, hosted tests, and deployed-site checks will be recorded after deployment.
+Implementation commit: [`97a2f35`](https://github.com/eswarb-dev/eswarb-dev/commit/97a2f35). Normal push to `main` succeeded. [Initial Pages build and deployment](https://github.com/eswarb-dev/eswarb-dev/actions/runs/49493149357) passed, including all three browser tests then present on Ubuntu/Chromium. The deployed front/back were captured and inspected; click and keyboard interaction worked. The later preference-change regression fix passes the expanded four-test suite locally.
+
+The unchanged [statistics workflow](https://github.com/eswarb-dev/eswarb-dev/actions/runs/49493243652) was manually executed successfully: both public API fetches validated and all eight Python tests passed. A real updated recent-project push timestamp produced bot commit `072464b`; it was fast-forwarded locally. The subsequent [workflow_run Pages refresh](https://github.com/eswarb-dev/eswarb-dev/actions/runs/49493293649) also passed, verifying the data-to-Pages update chain.
+
+The actual GitHub README loaded the static card and all three existing SVGs; desktop and 390 px mobile screenshots were captured, with no horizontal document overflow. Hosted verification of the final accessibility follow-up will be recorded after its deployment.
 
 ## Limitations
 

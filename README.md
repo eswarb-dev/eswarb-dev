@@ -8,7 +8,7 @@
 
 <table>
 <tr>
-<td valign="top"><img src="./assets/profile/profile-card.webp" width="320" alt="Eswar B — photographic developer profile card" /></td>
+<td valign="top"><a href="https://eswarb-dev.github.io/eswarb-dev/"><img src="./assets/profile/profile-card.webp" width="320" alt="Eswar B — open interactive developer profile card" /></a></td>
 <td valign="top"><img src="./info-card.svg" width="490" alt="Experience, stack, highlights" /></td>
 </tr>
 </table>
