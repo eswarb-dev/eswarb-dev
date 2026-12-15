@@ -69,7 +69,9 @@ Implementation commit: [`97a2f35`](https://github.com/eswarb-dev/eswarb-dev/comm
 
 The unchanged [statistics workflow](https://github.com/eswarb-dev/eswarb-dev/actions/runs/49493243652) was manually executed successfully: both public API fetches validated and all eight Python tests passed. A real updated recent-project push timestamp produced bot commit `072464b`; it was fast-forwarded locally. The subsequent [workflow_run Pages refresh](https://github.com/eswarb-dev/eswarb-dev/actions/runs/49493293649) also passed, verifying the data-to-Pages update chain.
 
-The actual GitHub README loaded the static card and all three existing SVGs; desktop and 390 px mobile screenshots were captured, with no horizontal document overflow. Hosted verification of the final accessibility follow-up will be recorded after its deployment.
+The actual GitHub README loaded the static card and all three existing SVGs; desktop and 390 px mobile screenshots were captured, with no horizontal document overflow.
+
+The final accessibility follow-up is [`6f5edd5`](https://github.com/eswarb-dev/eswarb-dev/commit/6f5edd5); normal push succeeded. Its [Pages build and deployment](https://github.com/eswarb-dev/eswarb-dev/actions/runs/49494655276) passed with all four browser tests. The live site was rechecked after deployment: HTTP 200, all assets loaded, click/keyboard interactions worked, reduced-motion mode switched faces immediately, mobile had no horizontal overflow, and there were no browser exceptions. Final `main` matches `origin/main`; working tree was clean before this report update.
 
 ## Limitations
 
