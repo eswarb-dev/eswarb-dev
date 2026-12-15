@@ -42,7 +42,8 @@ class ProfileTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 data.parse_leetcode(raw)
 
-    def test_failure_preserves_cache_and_other_service_runs(self):
+    @patch("builtins.print")
+    def test_failure_preserves_cache_and_other_service_runs(self, quiet):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
             snapshot = data.parse_leetcode(lc_response())

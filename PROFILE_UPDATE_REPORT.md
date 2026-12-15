@@ -52,14 +52,18 @@ Hosted execution uses only the built-in `GITHUB_TOKEN`; no additional secret is 
 - Both real API fetches succeeded; LeetCode breakdown was checked against its public GraphQL response. An independent visual comparison with the LeetCode website is not claimed.
 - All repository SVGs parsed as XML. Workflow YAML parsed locally; `git diff --check` passed.
 - Browser previews rendered with Playwright and installed Microsoft Edge at desktop (1000 px) and narrow (390 px) widths. Stats panels wrap to one column. Browser text bounds found no overflow in either statistics SVG or the unchanged information card. The two original panels keep their existing side-by-side table; their typography necessarily shrinks on narrow screens.
-- Portrait and stats were visually inspected after animation completion. Local previews are ignored under `.preview/`; the preview approximates README layout and does not itself prove GitHub's sanitizer behavior.
+- Portrait and stats were visually inspected after animation completion. Local previews are ignored under `.preview/`. After deployment, the actual GitHub README returned HTTP 200 and all four embedded SVGs loaded at their expected intrinsic dimensions. Desktop (1280 px) and mobile (390 px) screenshots were captured; the live mobile page had no horizontal document overflow, and statistics stacked vertically. The original paired panels remain small on mobile, as in the preserved design.
 - Targeted visual direction: an engineering portfolio in a restrained terminal; technical and personal; dark terminal surfaces; portrait and real activity as focal content; existing shell commands as the signature. Alignment and density were refined without rewriting curated copy. Guidance used from [Unslop by Damir Sokolovsky](https://heydamir.design/unslop), CC BY 4.0.
 
 ## Deployment record
 
 Repository-local identity: `eswarb-dev <eswarbalu28@gmail.com>`. Remote: `https://github.com/eswarb-dev/eswarb-dev.git`. Default branch: `main`.
 
-Implementation commit, push status, and hosted manual workflow results: pending deployment verification; this section will be updated with observed results.
+Implementation commit: [`edec1c00da6021590a91626baf87a5a80d9648f3`](https://github.com/eswarb-dev/eswarb-dev/commit/edec1c00da6021590a91626baf87a5a80d9648f3). Normal push to `origin/main` succeeded, and a fetch confirmed the remote branch matched the implementation commit.
+
+Manual hosted verification: [run 49480452655](https://github.com/eswarb-dev/eswarb-dev/actions/runs/49480452655) completed successfully. All eight tests passed on Ubuntu/Python 3.11. The actual refresh step logged successful validated fetches for both GitHub and LeetCode using only the built-in token. The commit step logged `No meaningful data changes`; remote HEAD stayed unchanged, verifying the no-change path. Failure warnings in that run's test step came from deliberately mocked outages, not live fetch failures; the tests now suppress that expected output to avoid misleading Actions annotations.
+
+The schedule configuration is verified, but a future scheduled event has not been observed. No deployment blocker remains. This report is finalized in a separate documentation/test-output commit so it can reference the implementation's immutable hash and observed hosted result.
 
 ## Limitations
 
