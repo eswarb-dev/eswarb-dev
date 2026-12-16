@@ -1,7 +1,7 @@
 {
   "username": "eswarb-dev",
   "languages": {
-    "TypeScript": 7683441,
+    "TypeScript": 7713707,
     "PLpgSQL": 297111,
     "JavaScript": 2142917,
     "PowerShell": 35036,
@@ -12,7 +12,7 @@
     "Go": 39504,
     "Shell": 939,
     "Kotlin": 76578,
-    "Rust": 91014,
+    "Rust": 138284,
     "Java": 63905
   },
   "repositoryCount": 17,
