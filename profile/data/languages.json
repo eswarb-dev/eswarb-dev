@@ -1,19 +1,20 @@
 {
   "username": "eswarb-dev",
   "languages": {
-    "TypeScript": 7648299,
+    "TypeScript": 7673997,
     "PLpgSQL": 297111,
     "JavaScript": 2142917,
-    "PowerShell": 32797,
+    "PowerShell": 35036,
     "Python": 1713734,
-    "HTML": 47817,
+    "HTML": 48279,
     "Dockerfile": 645,
-    "CSS": 318591,
+    "CSS": 318592,
     "Go": 39504,
     "Shell": 939,
     "Kotlin": 76578,
+    "Rust": 57020,
     "Java": 63905
   },
-  "repositoryCount": 16,
+  "repositoryCount": 17,
   "source": "GitHub REST repository languages"
 }

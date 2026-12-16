@@ -1,8 +1,12 @@
 name: Profile Cards
 on:
   schedule:
+    - cron: "*/15 * * * *"
+    - cron: "7 * * * *"
     - cron: "17 */3 * * *"
   workflow_dispatch:
+  repository_dispatch:
+    types: [profile-refresh]
   push:
     branches: [main]
     paths:
@@ -30,8 +34,16 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm test
+      - name: Select refresh mode
+        id: mode
+        shell: bash
+        run: |
+          if [[ "${{ github.event_name }}" == "workflow_dispatch" || "${{ github.event_name }}" == "push" ]]; then echo "mode=all" >> "$GITHUB_OUTPUT"
+          elif [[ "${{ github.event.schedule }}" == "*/15 * * * *" ]]; then echo "mode=commits" >> "$GITHUB_OUTPUT"
+          elif [[ "${{ github.event.schedule }}" == "7 * * * *" ]]; then echo "mode=stats" >> "$GITHUB_OUTPUT"
+          else echo "mode=languages" >> "$GITHUB_OUTPUT"; fi
       - name: Refresh public data
-        run: npm run fetch
+        run: npm run fetch -- --mode=${{ steps.mode.outputs.mode }}
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: npm run build
@@ -47,7 +59,7 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add README.md profile/data profile/cards
-            git commit -m "chore(profile): refresh GitHub and LeetCode activity [skip ci]"
+            git commit -m "chore(profile): refresh live profile data [skip ci]"
             if ! git push origin HEAD:main; then
               git fetch origin main
               git merge --no-edit -X ours origin/main

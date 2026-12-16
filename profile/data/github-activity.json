@@ -1,60 +1,60 @@
 {
   "username": "eswarb-dev",
-  "source": "GitHub public commit search",
+  "source": "GitHub REST repository histories + public commit search",
   "commits": [
     {
-      "sha": "d243f7eb04d02dd8569a7efaf800815519bd2dc2",
-      "shortSha": "d243f7e",
-      "message": "feat(phase-05): implement synthetic security testing and evidence-based detection",
-      "repository": "eswarb-dev/Agent-Escape-Room",
-      "repositoryUrl": "https://github.com/eswarb-dev/Agent-Escape-Room",
-      "commitUrl": "https://github.com/eswarb-dev/Agent-Escape-Room/commit/d243f7eb04d02dd8569a7efaf800815519bd2dc2",
-      "authoredAt": "2026-12-15T12:43:06.000+05:30"
+      "sha": "4758c1ca1f98b94c72313daec96d39412e9df5da",
+      "shortSha": "4758c1c",
+      "message": "feat(monitoring): collect GPU processes and account activity",
+      "repository": "eswarb-dev/GPU-Interface",
+      "repositoryUrl": "https://github.com/eswarb-dev/GPU-Interface",
+      "commitUrl": "https://github.com/eswarb-dev/GPU-Interface/commit/4758c1ca1f98b94c72313daec96d39412e9df5da",
+      "authoredAt": "2026-12-16T06:48:13Z"
     },
     {
-      "sha": "09009225c316d4c8330f84a024ea854e252c22d2",
-      "shortSha": "0900922",
-      "message": "fix(phase-02): resolve runtime integration and isolation compatibility issues",
-      "repository": "eswarb-dev/Agent-Escape-Room",
-      "repositoryUrl": "https://github.com/eswarb-dev/Agent-Escape-Room",
-      "commitUrl": "https://github.com/eswarb-dev/Agent-Escape-Room/commit/09009225c316d4c8330f84a024ea854e252c22d2",
-      "authoredAt": "2026-12-13T14:42:11.000+05:30"
+      "sha": "34285f8a79f4a2f2963a52ba0f26fe130f7f985f",
+      "shortSha": "34285f8",
+      "message": "feat(telemetry): implement runtime SSH collectors",
+      "repository": "eswarb-dev/GPU-Interface",
+      "repositoryUrl": "https://github.com/eswarb-dev/GPU-Interface",
+      "commitUrl": "https://github.com/eswarb-dev/GPU-Interface/commit/34285f8a79f4a2f2963a52ba0f26fe130f7f985f",
+      "authoredAt": "2026-12-16T06:40:14Z"
     },
     {
-      "sha": "237b5adf37a730ea326c2edac3ce4550b03d6bf8",
-      "shortSha": "237b5ad",
-      "message": "fix(phase-02): implement isolated tool worker and runtime readiness checks",
-      "repository": "eswarb-dev/Agent-Escape-Room",
-      "repositoryUrl": "https://github.com/eswarb-dev/Agent-Escape-Room",
-      "commitUrl": "https://github.com/eswarb-dev/Agent-Escape-Room/commit/237b5adf37a730ea326c2edac3ce4550b03d6bf8",
-      "authoredAt": "2026-12-13T12:32:42.000+05:30"
+      "sha": "8b8d9e8ccd0ab3081b2a5e5c18947b9abc5aa95e",
+      "shortSha": "8b8d9e8",
+      "message": "fix(terminal): enforce acknowledged output delivery",
+      "repository": "eswarb-dev/GPU-Interface",
+      "repositoryUrl": "https://github.com/eswarb-dev/GPU-Interface",
+      "commitUrl": "https://github.com/eswarb-dev/GPU-Interface/commit/8b8d9e8ccd0ab3081b2a5e5c18947b9abc5aa95e",
+      "authoredAt": "2026-12-16T06:29:57Z"
     },
     {
-      "sha": "38463bc3e323a22e820a43a31078c24b859117c9",
-      "shortSha": "38463bc",
-      "message": "feat(phase-02): implement bounded agent runtime and sandboxed mock tools",
-      "repository": "eswarb-dev/Agent-Escape-Room",
-      "repositoryUrl": "https://github.com/eswarb-dev/Agent-Escape-Room",
-      "commitUrl": "https://github.com/eswarb-dev/Agent-Escape-Room/commit/38463bc3e323a22e820a43a31078c24b859117c9",
-      "authoredAt": "2026-12-13T12:12:16.000+05:30"
+      "sha": "ccf383f921776aa294eb0fc4a5927aa237b3e503",
+      "shortSha": "ccf383f",
+      "message": "docs: correct terminal acceptance report",
+      "repository": "eswarb-dev/GPU-Interface",
+      "repositoryUrl": "https://github.com/eswarb-dev/GPU-Interface",
+      "commitUrl": "https://github.com/eswarb-dev/GPU-Interface/commit/ccf383f921776aa294eb0fc4a5927aa237b3e503",
+      "authoredAt": "2026-12-16T06:16:47Z"
     },
     {
-      "sha": "6f2b3be9456dc4c0b05d694df4dc7acbe8df1424",
-      "shortSha": "6f2b3be",
-      "message": "chore(phase-01): initialize project architecture and security foundation",
-      "repository": "eswarb-dev/Agent-Escape-Room",
-      "repositoryUrl": "https://github.com/eswarb-dev/Agent-Escape-Room",
-      "commitUrl": "https://github.com/eswarb-dev/Agent-Escape-Room/commit/6f2b3be9456dc4c0b05d694df4dc7acbe8df1424",
-      "authoredAt": "2026-12-13T10:32:01.000+05:30"
+      "sha": "fa5ba73936f7dca8592034cdb1e87429a77ecf68",
+      "shortSha": "fa5ba73",
+      "message": "fix(terminal): bound streaming and complete terminal tabs",
+      "repository": "eswarb-dev/GPU-Interface",
+      "repositoryUrl": "https://github.com/eswarb-dev/GPU-Interface",
+      "commitUrl": "https://github.com/eswarb-dev/GPU-Interface/commit/fa5ba73936f7dca8592034cdb1e87429a77ecf68",
+      "authoredAt": "2026-12-16T06:16:35Z"
     },
     {
-      "sha": "f60448433313c9114316f851d56c23ea06cf97f7",
-      "shortSha": "f604484",
-      "message": "chore: initialize LeetCode Solutions repository",
-      "repository": "eswarb-dev/LeetCode-Solutions",
-      "repositoryUrl": "https://github.com/eswarb-dev/LeetCode-Solutions",
-      "commitUrl": "https://github.com/eswarb-dev/LeetCode-Solutions/commit/f60448433313c9114316f851d56c23ea06cf97f7",
-      "authoredAt": "2026-12-12T10:01:30.000+05:30"
+      "sha": "934cd8b94236f79fd20ff1b840173870a5866bdf",
+      "shortSha": "934cd8b",
+      "message": "feat(terminal): implement remote SSH PTY streaming",
+      "repository": "eswarb-dev/GPU-Interface",
+      "repositoryUrl": "https://github.com/eswarb-dev/GPU-Interface",
+      "commitUrl": "https://github.com/eswarb-dev/GPU-Interface/commit/934cd8b94236f79fd20ff1b840173870a5866bdf",
+      "authoredAt": "2026-12-16T06:06:41Z"
     }
   ]
 }
