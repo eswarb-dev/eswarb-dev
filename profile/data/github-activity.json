@@ -3,58 +3,58 @@
   "source": "GitHub REST repository histories + public commit search",
   "commits": [
     {
-      "sha": "e5a91f7be764600de84eee4ce54c66218826a7e2",
-      "shortSha": "e5a91f7",
-      "message": "docs: record Phase 2.3A offline acceptance",
+      "sha": "a05f551d099b22c2e36e6768499e41ef315fb43b",
+      "shortSha": "a05f551",
+      "message": "docs(windows): document offline release validation",
       "repository": "eswarb-dev/GPU-Interface",
       "repositoryUrl": "https://github.com/eswarb-dev/GPU-Interface",
-      "commitUrl": "https://github.com/eswarb-dev/GPU-Interface/commit/e5a91f7be764600de84eee4ce54c66218826a7e2",
-      "authoredAt": "2026-12-16T06:56:15Z"
+      "commitUrl": "https://github.com/eswarb-dev/GPU-Interface/commit/a05f551d099b22c2e36e6768499e41ef315fb43b",
+      "authoredAt": "2026-12-16T10:19:45Z"
     },
     {
-      "sha": "eaf1e460948da3aa285d139495589d426fa20e97",
-      "shortSha": "eaf1e46",
-      "message": "fix(monitoring): bound ownership and correct aggregation",
+      "sha": "7c6c60d0ae88cf42a9663d13092da6236cc8beb5",
+      "shortSha": "7c6c60d",
+      "message": "build(windows): configure offline release packaging",
       "repository": "eswarb-dev/GPU-Interface",
       "repositoryUrl": "https://github.com/eswarb-dev/GPU-Interface",
-      "commitUrl": "https://github.com/eswarb-dev/GPU-Interface/commit/eaf1e460948da3aa285d139495589d426fa20e97",
-      "authoredAt": "2026-12-16T06:55:57Z"
+      "commitUrl": "https://github.com/eswarb-dev/GPU-Interface/commit/7c6c60d0ae88cf42a9663d13092da6236cc8beb5",
+      "authoredAt": "2026-12-16T10:16:29Z"
     },
     {
-      "sha": "4758c1ca1f98b94c72313daec96d39412e9df5da",
-      "shortSha": "4758c1c",
-      "message": "feat(monitoring): collect GPU processes and account activity",
+      "sha": "1e5268ea7a29a825d9ec500af07abdc7f0c85177",
+      "shortSha": "1e5268e",
+      "message": "test(ssh): validate concurrent telemetry and terminal lifecycle",
       "repository": "eswarb-dev/GPU-Interface",
       "repositoryUrl": "https://github.com/eswarb-dev/GPU-Interface",
-      "commitUrl": "https://github.com/eswarb-dev/GPU-Interface/commit/4758c1ca1f98b94c72313daec96d39412e9df5da",
-      "authoredAt": "2026-12-16T06:48:13Z"
+      "commitUrl": "https://github.com/eswarb-dev/GPU-Interface/commit/1e5268ea7a29a825d9ec500af07abdc7f0c85177",
+      "authoredAt": "2026-12-16T09:35:32Z"
     },
     {
-      "sha": "34285f8a79f4a2f2963a52ba0f26fe130f7f985f",
-      "shortSha": "34285f8",
-      "message": "feat(telemetry): implement runtime SSH collectors",
+      "sha": "a55d9df277407df33fd760aa44d9170df3a2907a",
+      "shortSha": "a55d9df",
+      "message": "docs(accounts): record safe switching implementation report",
       "repository": "eswarb-dev/GPU-Interface",
       "repositoryUrl": "https://github.com/eswarb-dev/GPU-Interface",
-      "commitUrl": "https://github.com/eswarb-dev/GPU-Interface/commit/34285f8a79f4a2f2963a52ba0f26fe130f7f985f",
-      "authoredAt": "2026-12-16T06:40:14Z"
+      "commitUrl": "https://github.com/eswarb-dev/GPU-Interface/commit/a55d9df277407df33fd760aa44d9170df3a2907a",
+      "authoredAt": "2026-12-16T08:58:47Z"
     },
     {
-      "sha": "8b8d9e8ccd0ab3081b2a5e5c18947b9abc5aa95e",
-      "shortSha": "8b8d9e8",
-      "message": "fix(terminal): enforce acknowledged output delivery",
+      "sha": "26863fadd43918b20970ef7ee2ed9da446bb8e5a",
+      "shortSha": "26863fa",
+      "message": "feat(accounts): implement safe account switching and connection identity isolation",
       "repository": "eswarb-dev/GPU-Interface",
       "repositoryUrl": "https://github.com/eswarb-dev/GPU-Interface",
-      "commitUrl": "https://github.com/eswarb-dev/GPU-Interface/commit/8b8d9e8ccd0ab3081b2a5e5c18947b9abc5aa95e",
-      "authoredAt": "2026-12-16T06:29:57Z"
+      "commitUrl": "https://github.com/eswarb-dev/GPU-Interface/commit/26863fadd43918b20970ef7ee2ed9da446bb8e5a",
+      "authoredAt": "2026-12-16T08:53:18Z"
     },
     {
-      "sha": "ccf383f921776aa294eb0fc4a5927aa237b3e503",
-      "shortSha": "ccf383f",
-      "message": "docs: correct terminal acceptance report",
+      "sha": "3167890a7cee3231121ea8f6636c5087d6264f4d",
+      "shortSha": "3167890",
+      "message": "docs(report): record phase 2.3C.2 telemetry results",
       "repository": "eswarb-dev/GPU-Interface",
       "repositoryUrl": "https://github.com/eswarb-dev/GPU-Interface",
-      "commitUrl": "https://github.com/eswarb-dev/GPU-Interface/commit/ccf383f921776aa294eb0fc4a5927aa237b3e503",
-      "authoredAt": "2026-12-16T06:16:47Z"
+      "commitUrl": "https://github.com/eswarb-dev/GPU-Interface/commit/3167890a7cee3231121ea8f6636c5087d6264f4d",
+      "authoredAt": "2026-12-16T08:26:43Z"
     }
   ]
 }
