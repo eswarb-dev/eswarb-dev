@@ -38,9 +38,9 @@ Completed locally on 2026-12-16:
 - `npm run assert:fresh` — passed.
 - `GPU-Interface` commit `1fba5d1` — confirmed by REST API with GitHub author login `eswarb-dev`; it is older than six newer eligible commits at this fetch and therefore is not in the six-row display window.
 
-GitHub Actions run URL: pending post-push manual/scheduled execution.
+GitHub Actions run URL: https://github.com/eswarb-dev/eswarb-dev/actions/runs/49739154504 (manual `workflow_dispatch`, completed successfully).
 
-Commit SHA: pending post-verification commit.
+Commit SHA: `7ff6bd54e02afeb4be92f30f858c398e7cb190a2` (implementation); generated publication commits `ba287df` and `3b9ecc1` were produced by the successful refresh and merged as `1c0d372`.
 
 ## Remaining limitations
 
