@@ -4,16 +4,16 @@
     "statistics": {
       "source": "GitHub REST + GraphQL",
       "status": "FRESH",
-      "lastAttemptAt": "2026-12-17T05:37:23.797Z",
-      "lastSuccessfulFetchAt": "2026-12-17T05:37:23.797Z",
+      "lastAttemptAt": "2026-12-17T12:49:57.690Z",
+      "lastSuccessfulFetchAt": "2026-12-17T12:49:57.690Z",
       "recordCount": 5,
       "error": null
     },
     "calendar": {
       "source": "GitHub GraphQL",
       "status": "FRESH",
-      "lastAttemptAt": "2026-12-17T05:37:24.337Z",
-      "lastSuccessfulFetchAt": "2026-12-17T05:37:24.337Z",
+      "lastAttemptAt": "2026-12-17T12:49:58.120Z",
+      "lastSuccessfulFetchAt": "2026-12-17T12:49:58.120Z",
       "recordCount": 365,
       "error": null
     },
@@ -44,8 +44,8 @@
     "leetcode": {
       "source": "LeetCode public GraphQL",
       "status": "FRESH",
-      "lastAttemptAt": "2026-12-17T05:37:24.339Z",
-      "lastSuccessfulFetchAt": "2026-12-17T05:37:24.339Z",
+      "lastAttemptAt": "2026-12-17T12:49:58.122Z",
+      "lastSuccessfulFetchAt": "2026-12-17T12:49:58.122Z",
       "recordCount": 1,
       "error": null
     }
