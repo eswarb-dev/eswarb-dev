@@ -3,58 +3,58 @@
   "source": "GitHub REST repository histories + public commit search",
   "commits": [
     {
-      "sha": "a05f551d099b22c2e36e6768499e41ef315fb43b",
-      "shortSha": "a05f551",
-      "message": "docs(windows): document offline release validation",
-      "repository": "eswarb-dev/GPU-Interface",
-      "repositoryUrl": "https://github.com/eswarb-dev/GPU-Interface",
-      "commitUrl": "https://github.com/eswarb-dev/GPU-Interface/commit/a05f551d099b22c2e36e6768499e41ef315fb43b",
-      "authoredAt": "2026-12-16T10:19:45Z"
+      "sha": "d243f7eb04d02dd8569a7efaf800815519bd2dc2",
+      "shortSha": "d243f7e",
+      "message": "feat(phase-05): implement synthetic security testing and evidence-based detection",
+      "repository": "eswarb-dev/Agent-Escape-Room",
+      "repositoryUrl": "https://github.com/eswarb-dev/Agent-Escape-Room",
+      "commitUrl": "https://github.com/eswarb-dev/Agent-Escape-Room/commit/d243f7eb04d02dd8569a7efaf800815519bd2dc2",
+      "authoredAt": "2026-12-15T07:13:06Z"
     },
     {
-      "sha": "7c6c60d0ae88cf42a9663d13092da6236cc8beb5",
-      "shortSha": "7c6c60d",
-      "message": "build(windows): configure offline release packaging",
-      "repository": "eswarb-dev/GPU-Interface",
-      "repositoryUrl": "https://github.com/eswarb-dev/GPU-Interface",
-      "commitUrl": "https://github.com/eswarb-dev/GPU-Interface/commit/7c6c60d0ae88cf42a9663d13092da6236cc8beb5",
-      "authoredAt": "2026-12-16T10:16:29Z"
+      "sha": "09009225c316d4c8330f84a024ea854e252c22d2",
+      "shortSha": "0900922",
+      "message": "fix(phase-02): resolve runtime integration and isolation compatibility issues",
+      "repository": "eswarb-dev/Agent-Escape-Room",
+      "repositoryUrl": "https://github.com/eswarb-dev/Agent-Escape-Room",
+      "commitUrl": "https://github.com/eswarb-dev/Agent-Escape-Room/commit/09009225c316d4c8330f84a024ea854e252c22d2",
+      "authoredAt": "2026-12-13T09:12:11Z"
     },
     {
-      "sha": "1e5268ea7a29a825d9ec500af07abdc7f0c85177",
-      "shortSha": "1e5268e",
-      "message": "test(ssh): validate concurrent telemetry and terminal lifecycle",
-      "repository": "eswarb-dev/GPU-Interface",
-      "repositoryUrl": "https://github.com/eswarb-dev/GPU-Interface",
-      "commitUrl": "https://github.com/eswarb-dev/GPU-Interface/commit/1e5268ea7a29a825d9ec500af07abdc7f0c85177",
-      "authoredAt": "2026-12-16T09:35:32Z"
+      "sha": "237b5adf37a730ea326c2edac3ce4550b03d6bf8",
+      "shortSha": "237b5ad",
+      "message": "fix(phase-02): implement isolated tool worker and runtime readiness checks",
+      "repository": "eswarb-dev/Agent-Escape-Room",
+      "repositoryUrl": "https://github.com/eswarb-dev/Agent-Escape-Room",
+      "commitUrl": "https://github.com/eswarb-dev/Agent-Escape-Room/commit/237b5adf37a730ea326c2edac3ce4550b03d6bf8",
+      "authoredAt": "2026-12-13T07:02:42Z"
     },
     {
-      "sha": "a55d9df277407df33fd760aa44d9170df3a2907a",
-      "shortSha": "a55d9df",
-      "message": "docs(accounts): record safe switching implementation report",
-      "repository": "eswarb-dev/GPU-Interface",
-      "repositoryUrl": "https://github.com/eswarb-dev/GPU-Interface",
-      "commitUrl": "https://github.com/eswarb-dev/GPU-Interface/commit/a55d9df277407df33fd760aa44d9170df3a2907a",
-      "authoredAt": "2026-12-16T08:58:47Z"
+      "sha": "38463bc3e323a22e820a43a31078c24b859117c9",
+      "shortSha": "38463bc",
+      "message": "feat(phase-02): implement bounded agent runtime and sandboxed mock tools",
+      "repository": "eswarb-dev/Agent-Escape-Room",
+      "repositoryUrl": "https://github.com/eswarb-dev/Agent-Escape-Room",
+      "commitUrl": "https://github.com/eswarb-dev/Agent-Escape-Room/commit/38463bc3e323a22e820a43a31078c24b859117c9",
+      "authoredAt": "2026-12-13T06:42:16Z"
     },
     {
-      "sha": "26863fadd43918b20970ef7ee2ed9da446bb8e5a",
-      "shortSha": "26863fa",
-      "message": "feat(accounts): implement safe account switching and connection identity isolation",
-      "repository": "eswarb-dev/GPU-Interface",
-      "repositoryUrl": "https://github.com/eswarb-dev/GPU-Interface",
-      "commitUrl": "https://github.com/eswarb-dev/GPU-Interface/commit/26863fadd43918b20970ef7ee2ed9da446bb8e5a",
-      "authoredAt": "2026-12-16T08:53:18Z"
+      "sha": "6f2b3be9456dc4c0b05d694df4dc7acbe8df1424",
+      "shortSha": "6f2b3be",
+      "message": "chore(phase-01): initialize project architecture and security foundation",
+      "repository": "eswarb-dev/Agent-Escape-Room",
+      "repositoryUrl": "https://github.com/eswarb-dev/Agent-Escape-Room",
+      "commitUrl": "https://github.com/eswarb-dev/Agent-Escape-Room/commit/6f2b3be9456dc4c0b05d694df4dc7acbe8df1424",
+      "authoredAt": "2026-12-13T05:02:01Z"
     },
     {
-      "sha": "3167890a7cee3231121ea8f6636c5087d6264f4d",
-      "shortSha": "3167890",
-      "message": "docs(report): record phase 2.3C.2 telemetry results",
-      "repository": "eswarb-dev/GPU-Interface",
-      "repositoryUrl": "https://github.com/eswarb-dev/GPU-Interface",
-      "commitUrl": "https://github.com/eswarb-dev/GPU-Interface/commit/3167890a7cee3231121ea8f6636c5087d6264f4d",
-      "authoredAt": "2026-12-16T08:26:43Z"
+      "sha": "f60448433313c9114316f851d56c23ea06cf97f7",
+      "shortSha": "f604484",
+      "message": "chore: initialize LeetCode Solutions repository",
+      "repository": "eswarb-dev/LeetCode-Solutions",
+      "repositoryUrl": "https://github.com/eswarb-dev/LeetCode-Solutions",
+      "commitUrl": "https://github.com/eswarb-dev/LeetCode-Solutions/commit/f60448433313c9114316f851d56c23ea06cf97f7",
+      "authoredAt": "2026-12-12T04:31:30Z"
     }
   ]
 }
