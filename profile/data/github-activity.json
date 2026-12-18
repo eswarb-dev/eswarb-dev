@@ -3,6 +3,24 @@
   "source": "GitHub REST repository histories + public commit search",
   "commits": [
     {
+      "sha": "88437f3a8db1fbd3aa5f0db62b839f1737830582",
+      "shortSha": "88437f3",
+      "message": "fix(repo): update pytest and align validation platforms",
+      "repository": "eswarb-dev/Agent-Escape-Room",
+      "repositoryUrl": "https://github.com/eswarb-dev/Agent-Escape-Room",
+      "commitUrl": "https://github.com/eswarb-dev/Agent-Escape-Room/commit/88437f3a8db1fbd3aa5f0db62b839f1737830582",
+      "authoredAt": "2026-12-18T08:28:28Z"
+    },
+    {
+      "sha": "e6872852f7a00b22ad4e696692d543dab962bcd9",
+      "shortSha": "e687285",
+      "message": "chore(repo): establish professional repository governance and release management",
+      "repository": "eswarb-dev/Agent-Escape-Room",
+      "repositoryUrl": "https://github.com/eswarb-dev/Agent-Escape-Room",
+      "commitUrl": "https://github.com/eswarb-dev/Agent-Escape-Room/commit/e6872852f7a00b22ad4e696692d543dab962bcd9",
+      "authoredAt": "2026-12-18T08:23:05Z"
+    },
+    {
       "sha": "d243f7eb04d02dd8569a7efaf800815519bd2dc2",
       "shortSha": "d243f7e",
       "message": "feat(phase-05): implement synthetic security testing and evidence-based detection",
@@ -37,24 +55,6 @@
       "repositoryUrl": "https://github.com/eswarb-dev/Agent-Escape-Room",
       "commitUrl": "https://github.com/eswarb-dev/Agent-Escape-Room/commit/38463bc3e323a22e820a43a31078c24b859117c9",
       "authoredAt": "2026-12-13T06:42:16Z"
-    },
-    {
-      "sha": "6f2b3be9456dc4c0b05d694df4dc7acbe8df1424",
-      "shortSha": "6f2b3be",
-      "message": "chore(phase-01): initialize project architecture and security foundation",
-      "repository": "eswarb-dev/Agent-Escape-Room",
-      "repositoryUrl": "https://github.com/eswarb-dev/Agent-Escape-Room",
-      "commitUrl": "https://github.com/eswarb-dev/Agent-Escape-Room/commit/6f2b3be9456dc4c0b05d694df4dc7acbe8df1424",
-      "authoredAt": "2026-12-13T05:02:01Z"
-    },
-    {
-      "sha": "f60448433313c9114316f851d56c23ea06cf97f7",
-      "shortSha": "f604484",
-      "message": "chore: initialize LeetCode Solutions repository",
-      "repository": "eswarb-dev/LeetCode-Solutions",
-      "repositoryUrl": "https://github.com/eswarb-dev/LeetCode-Solutions",
-      "commitUrl": "https://github.com/eswarb-dev/LeetCode-Solutions/commit/f60448433313c9114316f851d56c23ea06cf97f7",
-      "authoredAt": "2026-12-12T04:31:30Z"
     }
   ]
 }
