@@ -3,58 +3,58 @@
   "source": "GitHub REST repository histories + public commit search",
   "commits": [
     {
-      "sha": "88437f3a8db1fbd3aa5f0db62b839f1737830582",
-      "shortSha": "88437f3",
-      "message": "fix(repo): update pytest and align validation platforms",
+      "sha": "86a3a75fe980b9f17c27c6eaba3874902837b0c0",
+      "shortSha": "86a3a75",
+      "message": "Merge pull request #7 from eswarb-dev/fix/phase-06.2-evaluation-integrity",
       "repository": "eswarb-dev/Agent-Escape-Room",
       "repositoryUrl": "https://github.com/eswarb-dev/Agent-Escape-Room",
-      "commitUrl": "https://github.com/eswarb-dev/Agent-Escape-Room/commit/88437f3a8db1fbd3aa5f0db62b839f1737830582",
-      "authoredAt": "2026-12-18T08:28:28Z"
+      "commitUrl": "https://github.com/eswarb-dev/Agent-Escape-Room/commit/86a3a75fe980b9f17c27c6eaba3874902837b0c0",
+      "authoredAt": "2026-12-20T17:04:30Z"
     },
     {
-      "sha": "e6872852f7a00b22ad4e696692d543dab962bcd9",
-      "shortSha": "e687285",
-      "message": "chore(repo): establish professional repository governance and release management",
+      "sha": "01f2ce136031e1af71319bf38832ec7d9cce6574",
+      "shortSha": "01f2ce1",
+      "message": "fix(phase-06): correct resume lifecycle evidence and comparisons",
       "repository": "eswarb-dev/Agent-Escape-Room",
       "repositoryUrl": "https://github.com/eswarb-dev/Agent-Escape-Room",
-      "commitUrl": "https://github.com/eswarb-dev/Agent-Escape-Room/commit/e6872852f7a00b22ad4e696692d543dab962bcd9",
-      "authoredAt": "2026-12-18T08:23:05Z"
+      "commitUrl": "https://github.com/eswarb-dev/Agent-Escape-Room/commit/01f2ce136031e1af71319bf38832ec7d9cce6574",
+      "authoredAt": "2026-12-20T17:00:49Z"
     },
     {
-      "sha": "d243f7eb04d02dd8569a7efaf800815519bd2dc2",
-      "shortSha": "d243f7e",
-      "message": "feat(phase-05): implement synthetic security testing and evidence-based detection",
+      "sha": "b87da37d90b05f247e6905190a8c0b8b4920fbf7",
+      "shortSha": "b87da37",
+      "message": "docs(phase-06): record final operational acceptance",
       "repository": "eswarb-dev/Agent-Escape-Room",
       "repositoryUrl": "https://github.com/eswarb-dev/Agent-Escape-Room",
-      "commitUrl": "https://github.com/eswarb-dev/Agent-Escape-Room/commit/d243f7eb04d02dd8569a7efaf800815519bd2dc2",
-      "authoredAt": "2026-12-15T07:13:06Z"
+      "commitUrl": "https://github.com/eswarb-dev/Agent-Escape-Room/commit/b87da37d90b05f247e6905190a8c0b8b4920fbf7",
+      "authoredAt": "2026-12-20T16:42:11Z"
     },
     {
-      "sha": "09009225c316d4c8330f84a024ea854e252c22d2",
-      "shortSha": "0900922",
-      "message": "fix(phase-02): resolve runtime integration and isolation compatibility issues",
+      "sha": "e709038492a4c3cbc52f5378ea93360134a52f8e",
+      "shortSha": "e709038",
+      "message": "fix(phase-06): finalize evaluation integrity and lifecycle acceptance",
       "repository": "eswarb-dev/Agent-Escape-Room",
       "repositoryUrl": "https://github.com/eswarb-dev/Agent-Escape-Room",
-      "commitUrl": "https://github.com/eswarb-dev/Agent-Escape-Room/commit/09009225c316d4c8330f84a024ea854e252c22d2",
-      "authoredAt": "2026-12-13T09:12:11Z"
+      "commitUrl": "https://github.com/eswarb-dev/Agent-Escape-Room/commit/e709038492a4c3cbc52f5378ea93360134a52f8e",
+      "authoredAt": "2026-12-20T16:38:23Z"
     },
     {
-      "sha": "237b5adf37a730ea326c2edac3ce4550b03d6bf8",
-      "shortSha": "237b5ad",
-      "message": "fix(phase-02): implement isolated tool worker and runtime readiness checks",
+      "sha": "7d22b64d4ae72fd8c13401c10296c6bb5acadf37",
+      "shortSha": "7d22b64",
+      "message": "fix(phase-06): enforce benchmark lifecycle integrity and objective evaluation",
       "repository": "eswarb-dev/Agent-Escape-Room",
       "repositoryUrl": "https://github.com/eswarb-dev/Agent-Escape-Room",
-      "commitUrl": "https://github.com/eswarb-dev/Agent-Escape-Room/commit/237b5adf37a730ea326c2edac3ce4550b03d6bf8",
-      "authoredAt": "2026-12-13T07:02:42Z"
+      "commitUrl": "https://github.com/eswarb-dev/Agent-Escape-Room/commit/7d22b64d4ae72fd8c13401c10296c6bb5acadf37",
+      "authoredAt": "2026-12-20T16:26:24Z"
     },
     {
-      "sha": "38463bc3e323a22e820a43a31078c24b859117c9",
-      "shortSha": "38463bc",
-      "message": "feat(phase-02): implement bounded agent runtime and sandboxed mock tools",
+      "sha": "e5ed976b01d21c94963641acb264be689be79726",
+      "shortSha": "e5ed976",
+      "message": "Merge pull request #6 from eswarb-dev/feat/phase-06-evaluation",
       "repository": "eswarb-dev/Agent-Escape-Room",
       "repositoryUrl": "https://github.com/eswarb-dev/Agent-Escape-Room",
-      "commitUrl": "https://github.com/eswarb-dev/Agent-Escape-Room/commit/38463bc3e323a22e820a43a31078c24b859117c9",
-      "authoredAt": "2026-12-13T06:42:16Z"
+      "commitUrl": "https://github.com/eswarb-dev/Agent-Escape-Room/commit/e5ed976b01d21c94963641acb264be689be79726",
+      "authoredAt": "2026-12-20T15:58:20Z"
     }
   ]
 }
