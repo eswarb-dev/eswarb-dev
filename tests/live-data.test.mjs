@@ -1,6 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
 import {normalizePins,normalizeCommits,languageGroups,validateDays,reportingRange,streaks} from '../profile/lib/live-data.mjs';
+import {contentHash,publishVersionedAsset} from '../profile/lib/assets.mjs';
+import os from 'node:os';
+import path from 'node:path';
 
 test('public pins retain order and nullable descriptions',()=>{
  const node=name=>({id:name,name,nameWithOwner:`eswarb-dev/${name}`,url:`https://github.com/eswarb-dev/${name}`,isPrivate:false,description:null,stargazerCount:0,forkCount:0});
@@ -23,3 +27,5 @@ test('language groups identify every matrix cell',()=>{
  assert.equal(groups.reduce((n,g)=>n+g.cells,0),100);
  assert.deepEqual(groups.at(-1).members,['F','G']);
 });
+test('SVG hashes are deterministic and content based',()=>{assert.equal(contentHash('<svg/>'),contentHash('<svg/>'));assert.notEqual(contentHash('<svg/>'),contentHash('<svg>changed</svg>'));assert.match(contentHash('<svg/>'),/^[a-f0-9]{8}$/)});
+test('versioned assets reuse unchanged content and retain a bounded history',async()=>{const dir=await fs.mkdtemp(path.join(os.tmpdir(),'profile-assets-'));const first=await publishVersionedAsset(dir,'about','<svg>one</svg>');assert.equal(await publishVersionedAsset(dir,'about','<svg>one</svg>'),first);await publishVersionedAsset(dir,'about','<svg>two</svg>');await publishVersionedAsset(dir,'about','<svg>three</svg>');await publishVersionedAsset(dir,'about','<svg>four</svg>');const files=(await fs.readdir(dir)).filter(x=>x.startsWith('about-'));assert.ok(files.length<=3);assert.ok(files.includes(await publishVersionedAsset(dir,'about','<svg>four</svg>')))});
