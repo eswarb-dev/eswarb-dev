@@ -2,12 +2,12 @@
   "username": "eswarb-dev",
   "public_repositories": 17,
   "stars": 3,
-  "commits": 325,
-  "pull_requests": 4,
+  "commits": 334,
+  "pull_requests": 7,
   "issues": 1,
   "range": {
-    "start": "2025-12-20",
-    "end": "2026-12-19"
+    "start": "2025-12-21",
+    "end": "2026-12-20"
   },
   "source": "GitHub REST + GraphQL"
 }
