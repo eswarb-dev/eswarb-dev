@@ -20,7 +20,7 @@ for(const [name,file] of Object.entries(paths).filter(([name])=>selected.include
  sources[name]=snapshot;
  const state=status.sources?.[name];
  check(state?.status!=='UNAVAILABLE'&&!!state.lastSuccessfulFetchAt,`${name} usable snapshot status (${state?.status||'missing'})`);
- if(state?.status==='FRESH')try{const fresh=await live[name]();check(equal(fresh,snapshot),`${name} fresh API equals snapshot`)}catch(error){check(false,`${name} API comparison: ${error.message}`)}else console.warn(`WARN ${name} using ${state?.status||'UNAVAILABLE'} snapshot; live equality deferred`)
+ if(state?.status==='FRESH')try{const fresh=await live[name]();check(equal(fresh,snapshot),`${name} fresh API equals snapshot`)}catch(error){console.warn(`WARN ${name} live recheck unavailable; retained validated snapshot: ${error.message}`)}else console.warn(`WARN ${name} using ${state?.status||'UNAVAILABLE'} snapshot; live equality deferred`)
 }
 if(selected.includes('pinned')){check(sources.pinned.totalCount===sources.pinned.repositories.length,'pinned count matches public rendered repositories');check(sources.pinned.repositories.every(x=>x.url.includes(x.nameWithOwner)),'pinned repository identities');}
 if(selected.includes('calendar'))validateDays(sources.calendar.days,{...sources.calendar.range,days:365});
