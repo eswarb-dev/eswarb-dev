@@ -65,14 +65,14 @@ The generated dynamic assets are listed by the committed README. Current local v
 
 ## 8. GitHub Actions execution URL
 
-To be populated after the repaired commit is pushed and the Profile Cards workflow is manually dispatched.
+https://github.com/eswarb-dev/eswarb-dev/actions/runs/50765664606 (manual dispatch, successful)
 
 ## 9. Final Git commit SHA
 
-To be populated after the repaired commit is created.
+Implementation commit: `48cdbe35c62a2e700ba76e34651f8b521fb53f85` (`fix(profile): tolerate transient live verification failures`). The cache invalidation/live synchronization implementation is in parent commit `57b21aac1e361525d1319d941b6e39a7d0224fd6`.
 
 ## 10. Remaining limitations
 
 - GitHub Actions schedules are best-effort and may be delayed.
 - LeetCode's public GraphQL endpoint may rate-limit or change schema; valid cached data is retained on failure.
-- A successful local live verification does not guarantee that GitHub's CDN has completed global propagation; the published raw assets and profile README are checked after deployment.
+- The published README references 34 remote SVG assets; all 34 raw GitHub assets matched the generated local content. The live profile page exposed the hashed README asset reference. GitHub's rendered image text is not available as ordinary profile-page HTML, so the latest commit was verified in the published `about` SVG and source snapshot rather than by scraping image pixels.
